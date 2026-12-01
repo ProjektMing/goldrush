@@ -1,17 +1,17 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/refs/heads/master/schema.json",
-    "version": "1.9.2",
+    "version": "1.9.3",
     "description": "A modern, cross-platform SSH terminal client built for DevOps and developers.",
     "homepage": "https://github.com/joesdu/VelaShell",
     "license": "AGPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/joesdu/VelaShell/releases/download/1.9.2/VelaShell-1.9.2-win-x64.zip",
-            "hash": "efc04dca3b65c5ed76c42e7f6dbd97dab27b8542ca80214772d7c1f1cd4ebf6b"
+            "url": "https://github.com/joesdu/VelaShell/releases/download/1.9.3/VelaShell-1.9.3-win-x64.zip",
+            "hash": "0362c19b61e35ef60ae6752ad2f607db34f5013613daa897d8291c19c3170b9b"
         },
         "arm64": {
-            "url": "https://github.com/joesdu/VelaShell/releases/download/1.9.2/VelaShell-1.9.2-win-arm64.zip",
-            "hash": "e97e3c7b3810b71458c83a8dab1a15df3ec5ad800f44355f3519d9850b96d679"
+            "url": "https://github.com/joesdu/VelaShell/releases/download/1.9.3/VelaShell-1.9.3-win-arm64.zip",
+            "hash": "35d0290a52238c7a4ba3d0b6f86713a19fc882b58778ba16d846ff1ed42f6aff"
         }
     },
     "bin": "VelaShell.exe",
