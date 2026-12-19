@@ -1,13 +1,13 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/refs/heads/master/schema.json",
-    "version": "0.5.1",
+    "version": "0.6.0",
     "description": "The Cangjie SDK installer",
     "homepage": "https://cjv.zxilly.dev/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Zxilly/cjv/releases/download/v0.5.1/cjv_windows_amd64.zip",
-            "hash": "bb2f121228bbde62e6de64a904e07fe278de0132af0e57490497106961b9f3f7"
+            "url": "https://github.com/Zxilly/cjv/releases/download/v0.6.0/cjv_windows_amd64.zip",
+            "hash": "f92b2ec618ee925eb846b757e246da3b276558420a4f8ffef1536b9fa85c6651"
         }
     },
     "bin": "cjv.exe",
